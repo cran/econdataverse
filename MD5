@@ -1,0 +1,15 @@
+e99afb5e9537cdcb05870e51e2aafd30 *DESCRIPTION
+ffa175bc693a2f0237649d4f44326c1e *LICENSE
+961c1ce752a5ac0fe2051677918ea69e *NAMESPACE
+d67e455e864aaf9f70be4312294e9291 *R/attach.R
+49a4cb3b19c49a6266fb01df22d34069 *R/econdataverse-package.R
+a10e4924941824f02516529ea66a2ece *R/utils.R
+3e714fb20314e3c0483665ffb764eb56 *R/zzz.R
+f1f9369214b349294ea4c7c0fe29b26f *README.md
+73779a021e379d18753ea731a4918077 *man/econdataverse-package.Rd
+28526d272350ae55adae6ae4b438e5b2 *man/econdataverse_packages.Rd
+371065734fbe3e464db116a9a61acd0d *tests/testthat.R
+45cf1f010c85b9fa994511a2bf3f07b6 *tests/testthat/_snaps/attach.md
+f76c8207a04ccc9f40ef734d80f7cb19 *tests/testthat/test-attach.R
+e3f376e94354d0a977f81ee9a8b37af4 *tests/testthat/test-utils.R
+31f05fbc97e24af75cefd16ff67a4181 *tests/testthat/test-zzz.R
