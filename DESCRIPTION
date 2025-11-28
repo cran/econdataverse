@@ -1,6 +1,6 @@
 Package: econdataverse
 Title: Easily Load and Install the 'EconDataverse'
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Christoph", "Scheuch", , "christoph@tidy-intelligence.com", 
             role = c("aut", "cre", "cph"),
@@ -12,19 +12,19 @@ Description: The 'EconDataverse' is a universe of open-source packages to work
     more about the 'EconDataverse' at <https://www.econdataverse.org>.
 License: MIT + file LICENSE
 Depends: R (>= 4.1)
-Imports: cli (>= 3.6.1), econid, econtools, imfweo, oecdoda, owidapi,
-        uisapi, wbids, wbwdi
+Imports: cli (>= 3.6.1), econdatasets, econid, econtools, imfapi,
+        imfweo, oecdoda, owidapi, uisapi, wbids, wbwdi
 Suggests: testthat (>= 3.0.0)
 URL: https://github.com/tidy-intelligence/r-econdataverse,
         https://tidy-intelligence.github.io/r-econdataverse/
 BugReports: https://github.com/tidy-intelligence/r-econdataverse/issues
 Config/testthat/edition: 3
 Encoding: UTF-8
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-09-06 08:03:11 UTC; krise
+Packaged: 2025-11-28 21:20:29 UTC; krise
 Author: Christoph Scheuch [aut, cre, cph] (ORCID:
     <https://orcid.org/0009-0004-0423-6819>)
 Maintainer: Christoph Scheuch <christoph@tidy-intelligence.com>
 Repository: CRAN
-Date/Publication: 2025-09-10 08:50:13 UTC
+Date/Publication: 2025-11-28 21:40:02 UTC
